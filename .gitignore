@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Virtual env
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Outputs / artifacts
+*.txt
+*.log
+
+# OS/IDE
+.vscode/
+.idea/
+.DS_Store
